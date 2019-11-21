@@ -14,7 +14,7 @@ _In thousands, a preview of table_
 #### Table 2: Washington Population by Age
 _Preview of table_
 
-| County | Age 17-24 | Age 25-34 | 35-44 | 45-54 | Age 55-65 | Age 65 and over |
+| County | Age 17-24 | Age 25-34 | Age 35-44 | Age 45-54 | Age 55-65 | Age 65 and over |
 | - | - | - | - | - | - | - |
 | TOTAL | 768,569 | 1,040,526 | 962,303 | 939,625 | 968,761 | 1,173,475 |
 | ADAMS | 2,501 | 2,279 | 2,547 | 1,917 | 1,664 | 1,918 |
